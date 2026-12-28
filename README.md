@@ -1,6 +1,4 @@
-# Carbon-Neutrality-MATLAB                                                            
 # Carbon Neutrality — Model Development
-
 This is the clean rebuild from the CSV provided in `C:/Users/User/Downloads/GCB2021v34_MtCO2_flat.csv`. Its contents were copied into this project's `data` folder, and all result files in this folder were regenerated from that input.
 
 ## 01 Define requirements
